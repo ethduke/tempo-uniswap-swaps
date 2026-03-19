@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tempo Stable + Uniswap Swaps"
+  short_description: "Swap pathUSD/USDC.e and any token on Tempo"
